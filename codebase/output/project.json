@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "generated_at": "2026-02-15T17:21:40.064393",
+    "tool_version": "0.1.0"
+  },
+  "project": {
+    "name": "test",
+    "type": "",
+    "confidence": 0
+  },
+  "languages": [
+    "Python"
+  ],
+  "files": {
+    "count": 1,
+    "handled_by_adapters": [
+      "C:\\Users\\Sagun\\Desktop\\codebase\\test\\main.py"
+    ]
+  },
+  "frameworks": [],
+  "symbols": [
+    {
+      "kind": "function",
+      "name": "main",
+      "file": "C:\\Users\\Sagun\\Desktop\\codebase\\test\\main.py",
+      "location": {
+        "start_line": 1,
+        "end_line": 2
+      },
+      "is_method": false
+    }
+  ],
+  "entry_points": [],
+  "dependencies": {
+    "internal": {},
+    "external": []
+  },
+  "architecture": {
+    "style": "",
+    "confidence": 0
+  }
+}
